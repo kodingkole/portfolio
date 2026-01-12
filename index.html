@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kulsuma Akter Kole | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+    body{
+      background:#f9fafb;
+      color:#111827;
+    }
+    header{
+      background:#f97316;
+      padding:20px 0;
+    }
+    nav{
+      max-width:1100px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:0 20px;
+    }
+    nav h1{
+      color:#fff;
+      font-size:22px;
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+    nav ul li a{
+      color:#fff;
+      text-decoration:none;
+      font-size:14px;
+      cursor:pointer;
+    }
+    nav button{
+      background:#111827;
+      color:#fff;
+      border:none;
+      padding:8px 16px;
+      border-radius:6px;
+      cursor:pointer;
+    }
+    .hero{
+      max-width:1100px;
+      margin:auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:60px 20px;
+      gap:40px;
+    }
+    .hero-text h2{
+      font-size:38px;
+      margin-bottom:10px;
+    }
+    .hero-text span{
+      color:#f97316;
+    }
+    .hero-text p{
+      color:#6b7280;
+      margin:20px 0;
+      max-width:500px;
+    }
+    .hero-buttons button{
+      padding:10px 20px;
+      border-radius:6px;
+      border:none;
+      cursor:pointer;
+      margin-right:10px;
+    }
+    .btn-dark{
+      background:#111827;
+      color:#fff;
+    }
+    .hero-img img{
+      width:260px;
+      height:260px;
+      object-fit:cover;
+      border-radius:50%;
+      border:6px solid #f97316;
+    }
+    @media(max-width:768px){
+      .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+      .hero-buttons button{
+        margin-bottom:10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Portfolio</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a onclick="showAddress()">Address</a></li>
+      <li><a href="https://github.com/kodingkole" target="_blank">Projects</a></li>
+      <li><a onclick="showContact()">Contact</a></li>
+    </ul>
+    <button onclick="showContact()">Contact Me</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Hi,<br>I'm <span>Kulsuma Akter Kole</span><br>a Web Developer</h2>
+    <p>I am a Computer Science final-semester student who loves building clean, responsive websites using HTML, CSS, JavaScript, PHP, and MySQL.</p>
+    <div class="hero-buttons">
+      <button class="btn-dark" onclick="showContact()">Hire Me</button>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="image/profile.jpeg" alt="Profile Image">
+  </div>
+</section>
+
+<script>
+  function showContact(){
+    alert("📞 Phone: +880-1575618354\n📧 Email: akterkulsuma776@gmail.com");
+  }
+  function showAddress(){
+    alert("🏠 Address: Hossain Market, Tongi, Gazipur, Bangladesh");
+  }
+</script>
+
+</body>
+</html>
